@@ -1,2 +1,2 @@
-# jogo1
-jogo feito em 2025.1 A3 - perguntas e respostas
+# A3_Jogo_de_Tabuleiro
+Trabalho A3 - Desenvolver um jogo em Java
